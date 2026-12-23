@@ -13,7 +13,7 @@ Pure-[Blood](https://github.com/anomalyco/blood) (zero `unsafe`, zero FFI, zero 
 
 ## Installation
 
-Add `pmtiles` to your Blood package (targets Blood `v0.0.19`):
+Add `pmtiles` to your Blood package (targets Blood `v0.0.21`):
 
 ```sh
 blood pkg add --name pmtiles github:adonm/blood-pmtiles@v0.1.0
