@@ -1,0 +1,33 @@
+Lock {
+  deps: [
+    LockedDep {
+      name: "bsqlite"
+      url: "https://github.com/anomalyco/blood.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.0.19"
+      commit: "2d107f137191b2c89b36998034017627a48fbf34"
+      hash: "blake3:4f8d49e138781d56a61c6bc8e8cb867a8845fe0a57c2ec169cd82258ec859717"
+      path: "pkg/bsqlite"
+      caps: [.Clock, .Fs, .Stdio]
+    }
+    LockedDep {
+      name: "s3fifo"
+      url: "https://github.com/adonm/blood-s3fifo.git"
+      version: "0.1.1"
+      ref: "refs/tags/v0.1.1"
+      commit: "6bd776b88b52aa949ebf88ed81ac05ff0033872d"
+      hash: "blake3:7139bb48455d8bd3a7cad4f65e8f0eb48f45cee307a9c245a0beabab66506116"
+      caps: [.Clock, .Scheduler]
+    }
+    LockedDep {
+      name: "verify"
+      url: "https://github.com/anomalyco/blood.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.0.19"
+      commit: "2d107f137191b2c89b36998034017627a48fbf34"
+      hash: "blake3:bb86ae2aaf9c1f2d3bfd1e104877c48ea7acab8fa62a836935cc54aeada63147"
+      path: "pkg/verify"
+      test_only: true
+    }
+  ]
+}
